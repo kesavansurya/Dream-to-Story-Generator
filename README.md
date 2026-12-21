@@ -1,4 +1,3 @@
-Here is a README for your **Dream-to-Story-Generator** project that you can add to your GitHub repository.
 
 # ✨ Dream-to-Story-Generator
 
